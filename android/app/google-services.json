@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "946491153437",
+    "project_id": "cosmos-d8ee8",
+    "storage_bucket": "cosmos-d8ee8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:946491153437:android:e8795434d87532cee97af4",
+        "android_client_info": {
+          "package_name": "com.example.cosmos_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKDwGI15F65ddPR-MoaCl70BRzbtT7w2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
